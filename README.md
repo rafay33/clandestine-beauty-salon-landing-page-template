@@ -43,15 +43,16 @@ Check it out https://clandestine-beauty-salon-landing-page.netlify.app/
 ### Testimonials Section
 - Three versions: desktop, tablet, mobile.
 
-### Calendar in Booking Modal
+### Booking Modal
+#### Calendar
 - Day headers:
   - English/Italian desktop: 3 characters
   - English/Italian mobile: 2 characters
   - Hebrew: always 2 characters (letter + geresh)
-- Months change via gestures with appropriate animations.
+- Months can be changed via gestures.
 
 ### Checkout Tab
-- Pay button always enabled (no credit card validation) to allow bypassing with empty inputs.
+- To spare you from entering valid credit card information (and primarily to save myself time by avoiding the need to chat with the AI and implement a credit card validity check), I made the pay button enabled at all times so you can bypass this tab even if the input fields are empty.
 
 ### Hebrew AM/PM Variations  
 - Short (time slots): לפ', אח'
