@@ -3,6 +3,8 @@ Beauty salon landing page template made using [Next.js](https://nextjs.org/), [P
 
 Check it out https://clandestine-beauty-salon-landing-page.netlify.app/
 
+Successfully tested on Google Chrome 141 (Windows 11), Mozilla Firefox 136 (Fedora 42), and Safari (iPhone 7 - IOS 15.8.1)
+
 # Notes
 ### General
 - Content area max-width changes by `window.innerHeight`:
